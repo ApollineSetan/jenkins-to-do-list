@@ -17,7 +17,7 @@ pipeline {
         }
         stage("Test API") {
             steps {
-                sh 'node -e "require(\"./src/service/taskService\")" '
+                sh "node -e \"require('./src/service/taskService')\""
             }
         }
     }
